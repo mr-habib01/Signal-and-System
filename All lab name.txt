@@ -1,0 +1,50 @@
+Lab Experiment List
+Course Code: ICE-2204 Course Title: Signals and Systems Sessional
+
+1. Explain and Implementation of following Elementary Discrete Signals Using
+MATLAB/Python
+i) The unit sample sequence. ii) The unit step signal. iii) The unit
+ramp signal.
+
+2. Let . Here bold number indicates the 0 index.
+Determine and plot the following sequences. .
+
+3. Determine and plot the following sequences. ,
+.
+
+4. Plot following signal operations using user defined function - i) Addition ii) Folding
+iii) Signal shifting
+
+5. Explain and implementation of Convolution operation of sequences.
+
+6. Explain and generate sinusoidal wave with different frequency using
+MATLAB/Python.
+
+7. Explain and implement Discrete Fourier transform (DFT) and Inverse Discrete Fourier
+Transform (IDFT) using MATLAB/Python.
+
+8. Find the spectrum of the following signal:
+.
+
+9. Removing Noise from an Audio Signal
+Steps:
+a. Generate an audio signal (a pure sine wave of 440 Hz).
+b. Add random noise.
+c. Apply DFT to transform the signal to the frequency domain.
+d. Remove noise by filtering high frequencies.
+e. Apply Inverse DFT to get back the cleaned signal.
+
+10. Extract relevant features such as systolic peaks, diastolic points, and heart rate from
+PPG signal.
+
+11. Show Power Density Spectrum of a Square Wave.
+
+12. Show Fourier series approximation of square wave:
+[ ]
+
+13. To find the amplitude spectrum of the multi frequency signal:
+And also show approximate the Fourier transform integral for 0 ≤ f ≤ 900 Hz.
+
+14. Determine the discrete-time Fourier transform and show magnitude, angle, real and
+imaginary part of the following finite-duration sequence: at 501
+equispaced frequency between .
